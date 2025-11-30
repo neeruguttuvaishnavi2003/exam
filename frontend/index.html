@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Smart Task Analyzer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Task Analyzer</h1>
+    <div class="split">
+      <div class="left">
+        <h2>Input (JSON array)</h2>
+        <textarea id="taskInput" rows="18" placeholder='[{"title":"Fix bug","due_date":"2025-12-01","importance":8,"estimated_hours":3,"dependencies":[]} ]'></textarea>
+        <div class="controls">
+          <select id="strategy">
+            <option value="smart">Smart Balance</option>
+            <option value="fastest">Fastest Wins</option>
+            <option value="impact">High Impact</option>
+            <option value="deadline">Deadline Driven</option>
+          </select>
+          <button id="analyzeBtn">Analyze</button>
+        </div>
+      </div>
+      <div class="right">
+        <h2>Results</h2>
+        <div id="results"></div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
